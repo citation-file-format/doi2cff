@@ -32,7 +32,7 @@ def is_software_zenodo(zenodo_record):
 @main.command()
 @click.argument('doi')
 @click.option('--cff_fn',
-              type=click.File('x'),
+              type=click.File('x', lazy=True),
               default='CITATION.cff',
               help='Name of citation formatted output file',
               show_default=True)
